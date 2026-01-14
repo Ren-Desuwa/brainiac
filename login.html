@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1">
+	<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+	<link rel="stylesheet" href="login.css">
+	<title>Sign In — ESP32 OS</title>
+</head>
+<body>
+	<div class="login-wrapper">
+		<div class="login-card">
+			<div class="login-brand">ESP32 OS</div>
+			<form id="login-form">
+				<label class="field-label">Username</label>
+				<input id="username" name="username" type="text" autocomplete="username" required>
+
+				<label class="field-label">Password</label>
+				<input id="password" name="password" type="password" autocomplete="current-password" required>
+
+				<label class="field-label">Default account (optional)</label>
+				<input id="default-account" name="defaultAccount" type="text" placeholder="Player 1">
+
+				<div class="login-actions">
+					<button id="sign-in" type="submit">Sign In</button>
+					<a class="cancel" href="index.html">Back</a>
+				</div>
+
+				<div id="login-error" class="login-error" aria-live="polite"></div>
+			</form>
+			<div class="login-hint">This will call your ESP32 device and then authenticate with the server.</div>
+		</div>
+	</div>
+
+	<script src="mouse.js"></script>
+	<script src="login.js"></script>
+</body>
+</html>

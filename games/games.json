@@ -1,0 +1,25 @@
+[
+  {
+    "id": "osu-game",
+    "title": "Osu",
+    "path": "games/Osu/index.html",
+    "description": "Test your rhythm skills!",
+    "image": "assets/osu-placeholder.svg"
+  },
+  {
+    "id": "locked-game",
+    "title": "Coming Soon",
+    "path": "#",
+    "description": "DLC Required",
+    "image": "assets/locked-placeholder.svg",
+    "locked": true
+  }
+  ,
+  {
+    "id": "honey-collect",
+    "title": "Honey Collect",
+    "path": "games/HoneyCollect/index.html",
+    "description": "Collect pollen, avoid enemies, and deposit on landing spots!",
+    "image": "assets/honey-placeholder.svg"
+  }
+]
